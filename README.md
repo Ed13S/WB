@@ -2,7 +2,7 @@
 
 An interactive, single-page revision companion for **VCE Systems Engineering Units 3&4** and **VCE Physics Units 3&4**, built for exam revision against the 2026 study design. The idea: *see the systems, not just the formulae.*
 
-Everything lives in one self-contained file, `index.html`. There is no build step, no dependencies to install and no server required.
+It runs in your browser. There is nothing to install.
 
 ## Features
 
@@ -57,17 +57,9 @@ Everything lives in one self-contained file, `index.html`. There is no build ste
 
 ## Getting started
 
-**Online:** if GitHub Pages is enabled for this repo, open the published site.
+**Open it here:** <https://ed13s.github.io/WB/>
 
-**Locally:** clone the repo and open the file in a browser.
-
-```bash
-git clone https://github.com/Ed13S/WB.git
-cd WB
-open index.html   # macOS; on Windows/Linux just double-click the file
-```
-
-The site opens on a lock screen styled as a search box. Enter the access phrase to unlock it; your browser remembers the unlock, and the 🔒 
+The site opens on a lock screen styled as a search box. Enter the access phrase you were given to unlock it. Your browser remembers the unlock.
 
 ## Setting up Ask AI
 
@@ -78,25 +70,10 @@ The site opens on a lock screen styled as a search box. Enter the access phrase 
 
 Your key is stored only in your browser's `localStorage` and is sent only to OpenRouter. It is never written into the repo. If your chosen model supports image input, the chat can also see the diagram you are looking at; text-only models simply ignore it.
 
-## Project structure
-
-```
-WB/
-├── index.html   # the whole site: markup, styles and scripts
-└── README.md
-```
-
-## Tech notes
-
-- Plain HTML, CSS and vanilla JavaScript, with no frameworks or build tooling.
-- Diagrams are generated with inline SVG and animated with `requestAnimationFrame`.
-- Browser storage is used for the unlock state, theme, progress, bookmarks and the optional AI settings.
-- The only network call is the optional Ask AI request to `openrouter.ai`.
-
-## Editing the guide
-
-Each topic is a `<section class="topic">` in `index.html`, with a matching link in the top navigation. To add a topic, copy an existing section, give it a new `id`, and add a link in the relevant submenu (`submenu-systems` or `submenu-physics`).
-
 ## Disclaimer
 
 This is an unofficial study aid and is not affiliated with or endorsed by the VCAA. Always check the current official study design and exam specifications. This website was built to 2026 specifications. and therefore is correct as at 2026.
+
+## Licence
+
+All rights reserved. You may use this through the link above, or open an unmodified copy on your own device for personal use. You may not copy, modify, host or redistribute it. Suggestions are welcome: [open an issue](https://github.com/Ed13S/WB/issues). Full terms in [LICENSE](LICENSE).
